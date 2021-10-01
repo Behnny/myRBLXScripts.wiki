@@ -1,0 +1,1 @@
+Welcome to my wiki! Here, i'll be posting how to use my things, how to install, etc.
